@@ -1,7 +1,7 @@
 {
- "codigo": 6,
- "nombre": "0.8",
- "novedades": "La app ahora se llama PerfuMystic. Entra con tu cuenta, crea vendedores, reparte las rutas y sincroniza los celulares.",
- "archivo": "PerfuMystic-0.8.apk",
- "sha256": "f060216f13e71856c6953386e18537eacf72e73bb0881940115529c8f5afc674"
+ "codigo": 7,
+ "nombre": "0.8.1",
+ "novedades": "Todos los clientes en Inicio, en orden de número. Los días de Rutas se pueden minimizar.",
+ "archivo": "PerfuMystic-0.8.1.apk",
+ "sha256": "2c1f8435d6846d3143aa760b2194f083784dbeab301e03fd8cf174e90425e889"
 }

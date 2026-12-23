@@ -1,7 +1,7 @@
 {
- "codigo": 8,
- "nombre": "0.9",
- "novedades": "Traer lo nuevo de Mi Venta sin duplicar, encargos, recordatorios que suenan sin internet, deudas del negocio y copia de seguridad.",
- "archivo": "PerfuMystic-0.9.apk",
- "sha256": "da934d88592966e69a4be4c7a21881d41b842a6e04a05b50a3428258628fd5fd"
+ "codigo": 9,
+ "nombre": "0.10",
+ "novedades": "Cobros: los clientes más atrasados y los que más deben. Los vendedores pueden marcar un error para que lo revises. Actividad: quién hizo qué. Y puedes ver la app como la ve un vendedor.",
+ "archivo": "PerfuMystic-0.10.apk",
+ "sha256": "992984fb8994220065b08d943a0cf6f45d8b590d4d0eae42ace9d31bd74cd45d"
 }

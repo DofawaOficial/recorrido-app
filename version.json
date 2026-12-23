@@ -1,7 +1,7 @@
 {
- "codigo": 9,
- "nombre": "0.10",
- "novedades": "Cobros: los clientes más atrasados y los que más deben. Los vendedores pueden marcar un error para que lo revises. Actividad: quién hizo qué. Y puedes ver la app como la ve un vendedor.",
- "archivo": "PerfuMystic-0.10.apk",
- "sha256": "992984fb8994220065b08d943a0cf6f45d8b590d4d0eae42ace9d31bd74cd45d"
+ "codigo": 10,
+ "nombre": "1.0",
+ "novedades": "Versión 1.0: abre más rápido, cambia de pantalla al instante y pesa mucho menos. Tus datos se conservan.",
+ "archivo": "PerfuMystic-1.0.apk",
+ "sha256": "8298ee7498a8ddbe2feb25794aec557e80d010da2353d11beac59374c1a43c2b"
 }

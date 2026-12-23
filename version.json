@@ -1,7 +1,7 @@
 {
- "codigo": 5,
- "nombre": "0.7",
- "novedades": "Productos y bodega, cargar y cerrar la ruta, finanzas con detalle y gastos.",
- "archivo": "Recorrido-0.7.apk",
- "sha256": "ff2503adc8bbe1755231513f6aa84daac974ba71f33e5a8cc517d55bfc8f6fdd"
+ "codigo": 6,
+ "nombre": "0.8",
+ "novedades": "La app ahora se llama PerfuMystic. Entra con tu cuenta, crea vendedores, reparte las rutas y sincroniza los celulares.",
+ "archivo": "PerfuMystic-0.8.apk",
+ "sha256": "f060216f13e71856c6953386e18537eacf72e73bb0881940115529c8f5afc674"
 }

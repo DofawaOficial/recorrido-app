@@ -1,7 +1,7 @@
 {
- "codigo": 7,
- "nombre": "0.8.1",
- "novedades": "Todos los clientes en Inicio, en orden de número. Los días de Rutas se pueden minimizar.",
- "archivo": "PerfuMystic-0.8.1.apk",
- "sha256": "2c1f8435d6846d3143aa760b2194f083784dbeab301e03fd8cf174e90425e889"
+ "codigo": 8,
+ "nombre": "0.9",
+ "novedades": "Traer lo nuevo de Mi Venta sin duplicar, encargos, recordatorios que suenan sin internet, deudas del negocio y copia de seguridad.",
+ "archivo": "PerfuMystic-0.9.apk",
+ "sha256": "da934d88592966e69a4be4c7a21881d41b842a6e04a05b50a3428258628fd5fd"
 }
